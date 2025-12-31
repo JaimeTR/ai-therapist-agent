@@ -52,10 +52,10 @@ export default function LoginPage() {
         <Card className="w-full md:w-5/12 max-w-2xl p-8 md:p-10 rounded-3xl shadow-2xl border border-primary/10 bg-card/90 backdrop-blur-lg mt-12">
           <div className="mb-6 text-center">
             <h1 className="text-2xl md:text-3xl font-extrabold bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent mb-1 tracking-tight">
-              Sign In
+              Iniciar sesión
             </h1>
             <p className="text-base text-muted-foreground font-medium">
-              Welcome back! Please sign in to continue your journey.
+              ¡Bienvenido de nuevo! Por favor inicia sesión para continuar tu viaje.
             </p>
           </div>
           <form className="space-y-6" onSubmit={handleSubmit}>
@@ -65,7 +65,7 @@ export default function LoginPage() {
                   htmlFor="email"
                   className="block text-base font-semibold mb-1"
                 >
-                  Email
+                  Correo
                 </label>
                 <div className="relative">
                   <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
@@ -85,7 +85,7 @@ export default function LoginPage() {
                   htmlFor="password"
                   className="block text-base font-semibold mb-1"
                 >
-                  Password
+                  Contraseña
                 </label>
                 <div className="relative">
                   <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
@@ -119,20 +119,20 @@ export default function LoginPage() {
           <div className="flex flex-col items-center gap-2">
             <div className="flex items-center justify-center gap-2 text-sm">
               <span className="text-muted-foreground">
-                Don&apos;t have an account?
+                ¿No tienes una cuenta?
               </span>
               <Link
                 href="/signup"
                 className="text-primary font-semibold underline hover:text-primary/80 transition-colors"
               >
-                Sign up
+                Iniciar sesión
               </Link>
               <span className="text-muted-foreground">·</span>
               <Link
                 href="/forgot-password"
                 className="text-primary underline hover:text-primary/80 transition-colors"
               >
-                Forgot password?
+                ¿Olvidaste tu contraseña?
               </Link>
             </div>
           </div>

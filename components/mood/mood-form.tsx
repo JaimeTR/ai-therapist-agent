@@ -20,11 +20,11 @@ export function MoodForm({ onSuccess }: MoodFormProps) {
   const router = useRouter();
 
   const emotions = [
-    { value: 0, label: "😔", description: "Very Low" },
-    { value: 25, label: "😕", description: "Low" },
+    { value: 0, label: "😔", description: "Triste" },
+    { value: 25, label: "😕", description: "Desmotivado" },
     { value: 50, label: "😊", description: "Neutral" },
-    { value: 75, label: "😃", description: "Good" },
-    { value: 100, label: "🤗", description: "Great" },
+    { value: 75, label: "😃", description: "Bueno" },
+    { value: 100, label: "🤗", description: "Genial" },
   ];
 
   const currentEmotion =
@@ -37,8 +37,8 @@ export function MoodForm({ onSuccess }: MoodFormProps) {
     if (!isAuthenticated) {
       console.log("MoodForm: User not authenticated");
       toast({
-        title: "Authentication required",
-        description: "Please log in to track your mood",
+        title: "Se requiere autenticación",
+        description: "Por favor, inicie sesión para rastrear su estado de ánimo",
         variant: "destructive",
       });
       router.push("/login");
@@ -74,8 +74,8 @@ export function MoodForm({ onSuccess }: MoodFormProps) {
       console.log("MoodForm: Success response:", data);
 
       toast({
-        title: "Mood tracked successfully!",
-        description: "Your mood has been recorded.",
+        title: "Estado de ánimo registrado con éxito!",
+        description: "Tu estado de ánimo ha sido registrado.",
       });
 
       // Call onSuccess to close the modal
@@ -140,7 +140,7 @@ export function MoodForm({ onSuccess }: MoodFormProps) {
         {isLoading ? (
           <>
             <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-            Saving...
+            Guardando...
           </>
         ) : loading ? (
           "Loading..."

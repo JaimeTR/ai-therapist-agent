@@ -161,17 +161,17 @@ const generateInsights = (activities: Activity[]) => {
 
     if (latestMood > averageMood) {
       insights.push({
-        title: "Mood Improvement",
+        title: "Mejora del estado de ánimo",
         description:
-          "Your recent mood scores are above your weekly average. Keep up the good work!",
+          "Tus puntuaciones de estado de ánimo recientes están por encima de tu promedio semanal. ¡Sigue así!",
         icon: Brain,
         priority: "high",
       });
     } else if (latestMood < averageMood - 20) {
       insights.push({
-        title: "Mood Change Detected",
+        title: "Cambio de estado de ánimo detectado",
         description:
-          "I've noticed a dip in your mood. Would you like to try some mood-lifting activities?",
+          "He notado una disminución en tu estado de ánimo. ¿Te gustaría probar algunas actividades para mejorar tu estado de ánimo?",
         icon: Heart,
         priority: "high",
       });
@@ -186,16 +186,16 @@ const generateInsights = (activities: Activity[]) => {
     const dailyAverage = mindfulnessActivities.length / 7;
     if (dailyAverage >= 1) {
       insights.push({
-        title: "Consistent Practice",
-        description: `You've been regularly engaging in mindfulness activities. This can help reduce stress and improve focus.`,
+        title: "Práctica Consistente",
+        description: `Has estado participando regularmente en actividades de atención plena. Esto puede ayudar a reducir el estrés y mejorar la concentración.`,
         icon: Trophy,
         priority: "medium",
       });
     } else {
       insights.push({
-        title: "Mindfulness Opportunity",
+        title: "Oportunidad de Atención Plena",
         description:
-          "Try incorporating more mindfulness activities into your daily routine.",
+          "Intenta incorporar más actividades de atención plena en tu rutina diaria.",
         icon: Sparkles,
         priority: "low",
       });
@@ -211,18 +211,18 @@ const generateInsights = (activities: Activity[]) => {
 
   if (completionRate >= 80) {
     insights.push({
-      title: "High Achievement",
-      description: `You've completed ${Math.round(
+      title: "Alto Logro",
+      description: `Has completado ${Math.round(
         completionRate
-      )}% of your activities this week. Excellent commitment!`,
+      )}% de tus actividades esta semana. ¡Compromiso excelente!`,
       icon: Trophy,
       priority: "high",
     });
   } else if (completionRate < 50) {
     insights.push({
-      title: "Activity Reminder",
+      title: "Recordatorio de Actividad",
       description:
-        "You might benefit from setting smaller, more achievable daily goals.",
+        "Podrías beneficiarte de establecer metas diarias más pequeñas y alcanzables.",
       icon: Calendar,
       priority: "medium",
     });
@@ -238,17 +238,17 @@ const generateInsights = (activities: Activity[]) => {
 
   if (morningActivities.length > eveningActivities.length) {
     insights.push({
-      title: "Morning Person",
+      title: "Persona Matutina",
       description:
-        "You're most active in the mornings. Consider scheduling important tasks during your peak hours.",
+        "Eres más activo por las mañanas. Considera programar tareas importantes durante tus horas pico.",
       icon: Sun,
       priority: "medium",
     });
   } else if (eveningActivities.length > morningActivities.length) {
     insights.push({
-      title: "Evening Routine",
+      title: "Rutina Nocturna",
       description:
-        "You tend to be more active in the evenings. Make sure to wind down before bedtime.",
+        "Tiendes a estar más activo por las noches. Asegúrate de relajarte antes de dormir.",
       icon: Moon,
       priority: "medium",
     });
@@ -413,36 +413,36 @@ export default function Dashboard() {
   // Update wellness stats to reflect the changes
   const wellnessStats = [
     {
-      title: "Mood Score",
+      title: "Puntuación del estado de ánimo",
       value: dailyStats.moodScore ? `${dailyStats.moodScore}%` : "No data",
       icon: Brain,
       color: "text-purple-500",
       bgColor: "bg-purple-500/10",
-      description: "Today's average mood",
+      description: "Promedio de estado de ánimo de hoy",
     },
     {
-      title: "Completion Rate",
+      title: "Tasa de Finalización",
       value: "100%",
       icon: Trophy,
       color: "text-yellow-500",
       bgColor: "bg-yellow-500/10",
-      description: "Perfect completion rate",
+      description: "Tasa de finalización perfecta",
     },
     {
-      title: "Therapy Sessions",
-      value: `${dailyStats.mindfulnessCount} sessions`,
+      title: "Sesiones de Terapia",
+      value: `${dailyStats.mindfulnessCount} sesiones`,
       icon: Heart,
       color: "text-rose-500",
       bgColor: "bg-rose-500/10",
-      description: "Total sessions completed",
+      description: "Total de sesiones completadas",
     },
     {
-      title: "Total Activities",
+      title: "Total de Actividades",
       value: dailyStats.totalActivities.toString(),
       icon: Activity,
       color: "text-blue-500",
       bgColor: "bg-blue-500/10",
-      description: "Planned for today",
+      description: "Planificadas para hoy",
     },
   ];
 
@@ -619,7 +619,7 @@ export default function Dashboard() {
                         <div>
                           <div className="font-medium text-sm">Check-in</div>
                           <div className="text-xs text-muted-foreground mt-0.5">
-                            Quick wellness check
+                            Chequeo rápido de bienestar
                           </div>
                         </div>
                       </Button>
@@ -634,9 +634,9 @@ export default function Dashboard() {
               <CardHeader>
                 <div className="flex items-center justify-between">
                   <div>
-                    <CardTitle>Today's Overview</CardTitle>
+                    <CardTitle>Resumen de Hoy</CardTitle>
                     <CardDescription>
-                      Your wellness metrics for{" "}
+                      Tus métricas de bienestar para{" "}
                       {format(new Date(), "MMMM d, yyyy")}
                     </CardDescription>
                   </div>
@@ -672,7 +672,7 @@ export default function Dashboard() {
                   ))}
                 </div>
                 <div className="mt-4 text-xs text-muted-foreground text-right">
-                  Last updated: {format(dailyStats.lastUpdated, "h:mm a")}
+                  Última actualización: {format(dailyStats.lastUpdated, "h:mm a")}
                 </div>
               </CardContent>
             </Card>
@@ -682,10 +682,10 @@ export default function Dashboard() {
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
                   <BrainCircuit className="w-5 h-5 text-primary" />
-                  Insights
+                  Perspectivas
                 </CardTitle>
                 <CardDescription>
-                  Personalized recommendations based on your activity patterns
+                  Recomendaciones personalizadas basadas en tus patrones de actividad
                 </CardDescription>
               </CardHeader>
               <CardContent>
@@ -716,8 +716,8 @@ export default function Dashboard() {
                     <div className="text-center text-muted-foreground py-8">
                       <Activity className="w-8 h-8 mx-auto mb-3 opacity-50" />
                       <p>
-                        Complete more activities to receive personalized
-                        insights
+                        Complete more actividades to receive personalized
+                        perspectivas
                       </p>
                     </div>
                   )}
@@ -741,9 +741,9 @@ export default function Dashboard() {
       <Dialog open={showMoodModal} onOpenChange={setShowMoodModal}>
         <DialogContent className="sm:max-w-[425px]">
           <DialogHeader>
-            <DialogTitle>How are you feeling?</DialogTitle>
+            <DialogTitle>¿Cómo te sientes?</DialogTitle>
             <DialogDescription>
-              Move the slider to track your current mood
+              Mueve el control deslizante para rastrear tu estado de ánimo actual
             </DialogDescription>
           </DialogHeader>
           <MoodForm onSuccess={() => setShowMoodModal(false)} />
@@ -756,7 +756,7 @@ export default function Dashboard() {
           <div className="fixed inset-y-0 right-0 w-full max-w-sm bg-background border-l shadow-lg">
             <div className="flex h-full flex-col">
               <div className="flex items-center justify-between px-4 py-3 border-b">
-                <h3 className="font-semibold">AI Check-in</h3>
+                <h3 className="font-semibold">Registro de IA</h3>
                 <Button
                   variant="ghost"
                   size="icon"

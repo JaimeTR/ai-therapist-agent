@@ -43,10 +43,10 @@ export default function SignupPage() {
         <Card className="w-full md:w-5/12 max-w-2xl p-8 md:p-10 rounded-3xl shadow-2xl border border-primary/10 bg-card/90 backdrop-blur-lg mt-20">
           <div className="mb-6 text-center">
             <h1 className="text-2xl md:text-3xl font-extrabold bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent mb-1 tracking-tight">
-              Sign Up
+              Inscribirse
             </h1>
             <p className="text-base text-muted-foreground font-medium">
-              Create your account to start your journey with Aura.
+              Crea tu cuenta para comenzar tu viaje con Aura.
             </p>
           </div>
           <form className="space-y-6" onSubmit={handleSubmit}>
@@ -57,7 +57,7 @@ export default function SignupPage() {
                     htmlFor="name"
                     className="block text-base font-semibold mb-1"
                   >
-                    Name
+                    Nombre
                   </label>
                   <div className="relative">
                     <User className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
@@ -77,7 +77,7 @@ export default function SignupPage() {
                     htmlFor="email"
                     className="block text-base font-semibold mb-1"
                   >
-                    Email
+                    Correo
                   </label>
                   <div className="relative">
                     <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
@@ -98,7 +98,7 @@ export default function SignupPage() {
                   htmlFor="password"
                   className="block text-base font-semibold mb-1"
                 >
-                  Password
+                  Contraseña
                 </label>
                 <div className="relative">
                   <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
@@ -118,7 +118,7 @@ export default function SignupPage() {
                   htmlFor="confirmPassword"
                   className="block text-base font-semibold mb-1"
                 >
-                  Confirm Password
+                  Confirmar contraseña
                 </label>
                 <div className="relative">
                   <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
@@ -150,12 +150,12 @@ export default function SignupPage() {
           </form>
           <div className="my-6 border-t border-primary/10" />
           <p className="text-base text-center text-muted-foreground">
-            Already have an account?{" "}
+            ¿Ya tienes una cuenta?{" "}
             <Link
               href="/login"
               className="text-primary font-semibold underline hover:text-primary/80 transition-colors"
             >
-              Sign in
+              Iniciar sesión
             </Link>
           </p>
         </Card>

@@ -16,51 +16,51 @@ import {
 const features = [
   {
     icon: <Bot className="w-10 h-10 text-primary" />,
-    title: "AI-Powered Therapy",
+    title: "Terapia impulsada por IA",
     description:
-      "24/7 access to empathetic AI agents trained in various therapeutic approaches, providing personalized mental health support.",
+      "Acceso 24/7 a agentes de IA empáticos entrenados en diversos enfoques terapéuticos, que brindan apoyo personalizado para la salud mental.",
   },
   {
     icon: <Shield className="w-10 h-10 text-primary" />,
-    title: "Blockchain Security",
+    title: "Seguridad en Blockchain",
     description:
-      "Your therapy sessions are secured by blockchain technology, ensuring complete privacy and transparent record-keeping.",
+      "Tus sesiones de terapia están aseguradas por tecnología blockchain, garantizando completa privacidad y un registro transparente.",
   },
   {
     icon: <Brain className="w-10 h-10 text-primary" />,
-    title: "Smart Analysis",
+    title: "Análisis Inteligente",
     description:
-      "Advanced NLP and emotion detection helps understand your mental state and provide appropriate interventions.",
+      "El procesamiento de lenguaje natural avanzado y la detección de emociones ayudan a comprender tu estado mental y proporcionar intervenciones adecuadas.",
   },
   {
     icon: <Activity className="w-10 h-10 text-primary" />,
-    title: "Crisis Detection",
+    title: "Detección de Crisis",
     description:
-      "Real-time monitoring and emergency response protocols to ensure your safety during critical situations.",
+      "Monitoreo en tiempo real y protocolos de respuesta a emergencias para garantizar tu seguridad durante situaciones críticas.",
   },
   {
     icon: <Wifi className="w-10 h-10 text-primary" />,
-    title: "IoT Integration",
+    title: "Integración IoT",
     description:
-      "Connect with smart home devices to create an ambient therapeutic environment that adapts to your needs.",
+      "Conéctate con dispositivos inteligentes para crear un entorno terapéutico ambiental que se adapte a tus necesidades.",
   },
   {
     icon: <LineChart className="w-10 h-10 text-primary" />,
-    title: "Progress Tracking",
+    title: "Seguimiento del Progreso",
     description:
-      "Detailed analytics and insights about your mental health journey, with blockchain-verified session records.",
+      "Análisis detallados y perspectivas sobre tu viaje de salud mental, con registros de sesiones verificados por blockchain.",
   },
   {
     icon: <Fingerprint className="w-10 h-10 text-primary" />,
-    title: "Privacy First",
+    title: "Privacidad Primero",
     description:
-      "End-to-end encryption and zero-knowledge proofs ensure your data remains completely confidential.",
+      "La encriptación de extremo a extremo y las pruebas de conocimiento cero garantizan que tus datos permanezcan completamente confidenciales.",
   },
   {
     icon: <Heart className="w-10 h-10 text-primary" />,
-    title: "Holistic Care",
+    title: "Cuidado Holístico",
     description:
-      "Integration with wearables and health providers for comprehensive mental wellness monitoring.",
+      "Integración con dispositivos portátiles y proveedores de salud para un monitoreo integral del bienestar mental.",
   },
 ];
 
@@ -74,12 +74,12 @@ export default function FeaturesPage() {
         className="text-center mb-16"
       >
         <h1 className="text-4xl font-bold mb-6 bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent">
-          Platform Features
+          Características de la Plataforma
         </h1>
         <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-          Discover how our AI-powered platform revolutionizes mental health
-          support with cutting-edge technology and unwavering privacy
-          protection.
+          Descubre cómo nuestra plataforma impulsada por IA revoluciona el
+          apoyo a la salud mental con tecnología de vanguardia y una
+          protección de privacidad inquebrantable.
         </p>
       </motion.div>
 
@@ -106,16 +106,16 @@ export default function FeaturesPage() {
         transition={{ duration: 0.5, delay: 0.8 }}
         className="text-center mt-16"
       >
-        <h2 className="text-2xl font-semibold mb-4">Ready to Get Started?</h2>
+        <h2 className="text-2xl font-semibold mb-4">¿Listo para empezar?</h2>
         <p className="text-muted-foreground mb-8">
-          Join thousands of users benefiting from AI-powered mental health
-          support.
+          Únete a miles de usuarios que se benefician del apoyo a la salud
+          mental impulsado por IA.
         </p>
         <a
           href="/dashboard"
           className="inline-flex items-center px-6 py-3 rounded-lg bg-primary text-primary-foreground hover:bg-primary/90 transition-colors"
         >
-          Start Your Journey
+          Comienza tu Viaje
           <Heart className="ml-2 w-5 h-5" />
         </a>
       </motion.div>

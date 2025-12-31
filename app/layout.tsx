@@ -14,8 +14,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "AI Therapy Agent",
-  description: "Your personal AI therapy companion",
+  title: "Agente Terapéutico AI",
+  description: "Tu compañero de terapia AI personal",
 };
 
 export default function RootLayout({

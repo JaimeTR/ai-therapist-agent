@@ -91,18 +91,18 @@ export function MoodTracker() {
           <div className="space-y-1">
             <CardTitle className="text-xl font-semibold flex items-center gap-2">
               <Brain className="h-5 w-5 text-primary" />
-              Mood Insights
+              Perspectivas sobre el estado de ánimo
             </CardTitle>
             <p className="text-sm text-muted-foreground">
-              Your emotional journey over time
+              Tu viaje emocional a lo largo del tiempo
             </p>
           </div>
           <div className="flex gap-2">
             <Button variant="outline" size="sm">
-              Week
+              Semana
             </Button>
             <Button variant="ghost" size="sm">
-              Month
+              Mes
             </Button>
           </div>
         </div>
@@ -129,7 +129,7 @@ export function MoodTracker() {
                     >
                       <div className="flex items-center justify-between">
                         <h4 className="font-semibold">
-                          {day.day}'s Activities
+                          Actividades de {day.day}
                         </h4>
                         <div className="flex items-center gap-1">
                           <Target className="w-4 h-4 text-primary" />
@@ -176,12 +176,12 @@ export function MoodTracker() {
                       <div className="grid grid-cols-2 gap-2 pt-2 border-t border-border">
                         <div className="text-center">
                           <p className="text-xs text-muted-foreground">
-                            Energy
+                            Energía
                           </p>
                           <Progress value={day.energy} className="h-1 mt-1" />
                         </div>
                         <div className="text-center">
-                          <p className="text-xs text-muted-foreground">Sleep</p>
+                          <p className="text-xs text-muted-foreground">Sueño</p>
                           <p className="text-sm font-medium">{day.sleep}hrs</p>
                         </div>
                       </div>
@@ -243,9 +243,9 @@ export function MoodTracker() {
           <div className="flex items-center justify-between mb-4">
             <h4 className="font-medium flex items-center gap-2">
               <Calendar className="w-4 h-4 text-primary" />
-              Monthly Overview
+              Resumen mensual
             </h4>
-            <p className="text-sm text-muted-foreground">Average mood: 77%</p>
+            <p className="text-sm text-muted-foreground">Promedio de estado de ánimo: 77%</p>
           </div>
           <div className="grid grid-cols-4 gap-2">
             {moodData.monthly.map((week) => (
@@ -253,9 +253,9 @@ export function MoodTracker() {
                 key={week.week}
                 className="p-2 rounded-lg bg-primary/5 text-center"
               >
-                <p className="text-sm font-medium">Week {week.week}</p>
+                <p className="text-sm font-medium">Semana {week.week}</p>
                 <p className="text-xs text-muted-foreground">
-                  Avg: {week.average}%
+                  Prom: {week.average}%
                 </p>
                 <div className="text-xs space-x-2 text-muted-foreground">
                   <span className="text-green-500">↑{week.peak}</span>

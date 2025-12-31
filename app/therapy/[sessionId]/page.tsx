@@ -176,7 +176,7 @@ export default function TherapyPage() {
           {
             role: "assistant",
             content:
-              "I apologize, but I'm having trouble loading the chat session. Please try refreshing the page.",
+              "Disculpe, pero tengo problemas para cargar la sesión de chat. Intente actualizar la página.",
             timestamp: new Date(),
           },
         ]);
@@ -431,7 +431,7 @@ export default function TherapyPage() {
         <div className="w-80 flex flex-col border-r bg-muted/30">
           <div className="p-4 border-b">
             <div className="flex items-center justify-between mb-4">
-              <h2 className="text-lg font-semibold">Chat Sessions</h2>
+              <h2 className="text-lg font-semibold">Sesiones de chat</h2>
               <Button
                 variant="ghost"
                 size="icon"
@@ -457,7 +457,7 @@ export default function TherapyPage() {
               ) : (
                 <MessageSquare className="w-4 h-4" />
               )}
-              New Session
+              Nueva sesión
             </Button>
           </div>
 
@@ -486,7 +486,7 @@ export default function TherapyPage() {
                   </p>
                   <div className="flex items-center justify-between mt-2">
                     <span className="text-xs text-muted-foreground">
-                      {session.messages.length} messages
+                      {session.messages.length} mensajes
                     </span>
                     <span className="text-xs text-muted-foreground">
                       {(() => {
@@ -519,9 +519,9 @@ export default function TherapyPage() {
                 <Bot className="w-5 h-5" />
               </div>
               <div>
-                <h2 className="font-semibold">AI Therapist</h2>
+                <h2 className="font-semibold">Aira IA</h2>
                 <p className="text-sm text-muted-foreground">
-                  {messages.length} messages
+                  {messages.length} mensajes
                 </p>
               </div>
             </div>
@@ -552,11 +552,11 @@ export default function TherapyPage() {
                         </motion.div>
                       </div>
                       <span className="bg-gradient-to-r from-primary/90 to-primary bg-clip-text text-transparent">
-                        AI Therapist
+                        Aira IA
                       </span>
                     </div>
                     <p className="text-muted-foreground mt-2">
-                      How can I assist you today?
+                      ¿Cómo puedo ayudarte hoy?
                     </p>
                   </div>
                 </div>
@@ -621,8 +621,8 @@ export default function TherapyPage() {
                           <div className="flex items-center justify-between">
                             <p className="font-medium text-sm">
                               {msg.role === "assistant"
-                                ? "AI Therapist"
-                                : "You"}
+                                ? "Aira IA"
+                                : "Tu"}
                             </p>
                             {msg.metadata?.technique && (
                               <Badge variant="secondary" className="text-xs">
@@ -656,8 +656,8 @@ export default function TherapyPage() {
                       </div>
                     </div>
                     <div className="flex-1 space-y-2">
-                      <p className="font-medium text-sm">AI Therapist</p>
-                      <p className="text-sm text-muted-foreground">Typing...</p>
+                      <p className="font-medium text-sm">Aira IA</p>
+                      <p className="text-sm text-muted-foreground">Escribiendo...</p>
                     </div>
                   </motion.div>
                 )}
@@ -678,8 +678,8 @@ export default function TherapyPage() {
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder={
                     isChatPaused
-                      ? "Complete the activity to continue..."
-                      : "Ask me anything..."
+                      ? "Completa la actividad para continuar..."
+                      : "Pregúntame cualquier cosa..."
                   }
                   className={cn(
                     "w-full resize-none rounded-2xl border bg-background",
@@ -722,12 +722,12 @@ export default function TherapyPage() {
               </div>
             </form>
             <div className="mt-2 text-xs text-center text-muted-foreground">
-              Press <kbd className="px-2 py-0.5 rounded bg-muted">Enter ↵</kbd>{" "}
-              to send,
+              Presiona <kbd className="px-2 py-0.5 rounded bg-muted">Enter ↵</kbd>{" "}
+              para enviar,
               <kbd className="px-2 py-0.5 rounded bg-muted ml-1">
                 Shift + Enter
               </kbd>{" "}
-              for new line
+              para nueva línea
             </div>
           </div>
         </div>

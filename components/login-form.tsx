@@ -34,7 +34,7 @@ export function LoginForm() {
             ) : (
               <Icons.google className="h-4 w-4" />
             )}{" "}
-            Continue with Google
+            Continuar con Google
           </Button>
         </div>
       </form>
@@ -44,7 +44,7 @@ export function LoginForm() {
         </div>
         <div className="relative flex justify-center text-xs uppercase">
           <span className="bg-background px-2 text-muted-foreground">
-            Or continue with
+            O continuar con
           </span>
         </div>
       </div>
@@ -55,7 +55,7 @@ export function LoginForm() {
             variant="link"
             className="p-0 text-foreground font-medium hover:text-foreground/80 transition-colors"
           >
-            Sign up
+            Registrarse
           </Button>
         </p>
       </div>

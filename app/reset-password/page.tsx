@@ -36,22 +36,22 @@ export default function ResetPasswordPage() {
         <Card className="w-full md:w-5/12 max-w-2xl p-8 md:p-10 rounded-3xl shadow-2xl border border-primary/10 bg-card/90 backdrop-blur-lg mt-20">
           <div className="mb-6 text-center">
             <h1 className="text-2xl md:text-3xl font-extrabold bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent mb-1 tracking-tight">
-              Reset Password
+              Restablecer contraseña
             </h1>
             <p className="text-base text-muted-foreground font-medium">
-              Enter your new password below.
+              Ingresa tu nueva contraseña a continuación.
             </p>
           </div>
           {success ? (
             <div className="text-center py-8">
               <p className="text-lg text-primary font-semibold mb-2">
-                Password reset successful!
+                ¡Restablecimiento de contraseña exitoso!
               </p>
               <Link
                 href="/login"
                 className="text-primary font-semibold underline hover:text-primary/80 transition-colors"
               >
-                Sign in
+                Iniciar sesión
               </Link>
             </div>
           ) : (
@@ -61,7 +61,7 @@ export default function ResetPasswordPage() {
                   htmlFor="password"
                   className="block text-base font-semibold mb-1"
                 >
-                  New Password
+                  Nueva contraseña
                 </label>
                 <div className="relative">
                   <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
@@ -81,7 +81,7 @@ export default function ResetPasswordPage() {
                   htmlFor="confirmPassword"
                   className="block text-base font-semibold mb-1"
                 >
-                  Confirm New Password
+                  Confirmar nueva contraseña
                 </label>
                 <div className="relative">
                   <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
@@ -113,12 +113,12 @@ export default function ResetPasswordPage() {
           )}
           <div className="my-6 border-t border-primary/10" />
           <p className="text-base text-center text-muted-foreground">
-            Remembered your password?{" "}
+            ¿Recordaste tu contraseña?{" "}
             <Link
               href="/login"
               className="text-primary font-semibold underline hover:text-primary/80 transition-colors"
             >
-              Sign in
+              Iniciar sesión
             </Link>
           </p>
         </Card>

@@ -29,19 +29,19 @@ export default function ForgotPasswordPage() {
         <Card className="w-full md:w-5/12 max-w-2xl p-8 md:p-10 rounded-3xl shadow-2xl border border-primary/10 bg-card/90 backdrop-blur-lg mt-20">
           <div className="mb-6 text-center">
             <h1 className="text-2xl md:text-3xl font-extrabold bg-gradient-to-r from-primary to-primary/80 bg-clip-text text-transparent mb-1 tracking-tight">
-              Forgot Password
+              Has olvidado tu contraseña?
             </h1>
             <p className="text-base text-muted-foreground font-medium">
-              Enter your email to receive a password reset link.
+              Ingresa tu correo electrónico para recibir un enlace de restablecimiento de contraseña.
             </p>
           </div>
           {submitted ? (
             <div className="text-center py-8">
               <p className="text-lg text-primary font-semibold mb-2">
-                Check your email!
+                ¡Revisa tu correo electrónico!
               </p>
               <p className="text-muted-foreground">
-                If an account exists, a reset link has been sent.
+                Si existe una cuenta, se ha enviado un enlace de restablecimiento.
               </p>
             </div>
           ) : (
@@ -51,7 +51,7 @@ export default function ForgotPasswordPage() {
                   htmlFor="email"
                   className="block text-base font-semibold mb-1"
                 >
-                  Email
+                  Correo
                 </label>
                 <div className="relative">
                   <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
@@ -78,12 +78,12 @@ export default function ForgotPasswordPage() {
           )}
           <div className="my-6 border-t border-primary/10" />
           <p className="text-base text-center text-muted-foreground">
-            Remembered your password?{" "}
+            ¿Recordaste tu contraseña?{" "}
             <Link
               href="/login"
               className="text-primary font-semibold underline hover:text-primary/80 transition-colors"
             >
-              Sign in
+              Iniciar sesión
             </Link>
           </p>
         </Card>
